@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Index</title>
+    <style>
+        :root {
+            --bg-color: #ffffff;
+            --text-main: #1a1a1a;
+            --text-muted: #666666;
+            --border-color: #eeeeee;
+            --hover-bg: #f9f9f9;
+            --accent: #0070f3;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            padding: 80px 20px;
+        }
+
+        .wrapper {
+            width: 100%;
+            max-width: 650px;
+        }
+
+        h1 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 40px;
+            letter-spacing: -0.02em;
+        }
+
+        .project-list {
+            display: flex;
+            flex-direction: column;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .project-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 8px;
+            text-decoration: none;
+            color: inherit;
+            border-bottom: 1px solid var(--border-color);
+            transition: background 0.1s ease;
+        }
+
+        .project-item:hover {
+            background-color: var(--hover-bg);
+        }
+
+        .project-item:hover .project-name {
+            color: var(--accent);
+        }
+
+        .project-name {
+            font-weight: 500;
+            font-size: 1rem;
+            transition: color 0.1s ease;
+        }
+
+        .project-meta {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            font-variant-numeric: tabular-nums;
+        }
+
+        /* Small indicator arrow that only shows on hover */
+        .project-item::after {
+            content: '→';
+            margin-left: 15px;
+            opacity: 0;
+            color: var(--accent);
+            transform: translateX(-5px);
+            transition: all 0.2s ease;
+        }
+
+        .project-item:hover::after {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <h1>Directory</h1>
+
+        <nav class="project-list">
+            <a href="./counter/index.html" class="project-item">
+                <span class="project-name">Counter App</span>
+                <span class="project-meta">Project 01</span>
+            </a>
+
+            <a href="./random_number/index.html" class="project-item">
+                <span class="project-name">Random Number</span>
+                <span class="project-meta">Project 02</span>
+            </a>
+
+            <a href="./random_hex_color/index.html" class="project-item">
+                <span class="project-name">Random Color</span>
+                <span class="project-meta">Project 03</span>
+            </a>
+
+
+        </nav>
+    </div>
+
+</body>
+</html>
